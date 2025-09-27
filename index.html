@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Buat kamu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="frame">
+        <aside class="media-col">
+            <div class="media-card photo-card">
+                <img src="image/mikamil.jpg" alt="Kita" class="media-img">
+            </div>
+
+            <div class="media-card video-card">
+                <video controls class="media-video">
+                    <source src="video/mikmil.mp4" type="video/mp4">
+                    Browser tidak mendukung video.
+                </video>
+            </div>
+
+            <div class="media-card audio-card">
+                <audio controls class="media-audio">
+                    <source src="music/fav.mp3" type="audio/mp3">
+                    Browser tidak mendukung audio.
+                </audio>
+                <a class="link-btn" href="music/fav.mp3" target="_blank">Buka musik di tab baru</a>
+            </div> 
+        </aside>
+
+        <section class="msg-col">
+            <h1>Hi, Sayang . . .</h1>
+            <p class="lead">Ini ada pesan kecil dari aku, buat Milan yang aku sayang.</p>
+
+            <div class="message-box" id="pesan">
+                <p>Saat aku sama kamu terus, aku sering
+                    senyum-senyum sendiri, kayak orang gila...
+                    sekarang emang gila sih, tergila gila sama kamu
+                    aku penegen sama kamu terus sayang, jujur
+                    aku sayang banget sama kamu, my shaylaa ✨🎨.
+                </p>
+                <p class="note"> - Mikael.</p>
+            </div>
+
+            <div class="controls">
+                <button class="btn primary" onclick="copyMessage()">Salin Pesan</button>
+                <button class="btn ghost" onclick="downloadCard()">Download HTML</button>
+            </div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
